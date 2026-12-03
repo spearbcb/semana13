@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReservaLab · Laboratorio de cómputo</title>
+<link rel="stylesheet" href="estilos.css"><script src="script.js" defer></script>
+<body><header><div class="bar"><a class="brand" href="#inicio"><span>RL</span> ReservaLab</a><nav aria-label="Navegación principal"><a href="#turnos">Horarios</a><a href="#reservas">Mis reservas</a></nav></div></header>
+<main>
+<section id="inicio" class="view"><div class="hero"><div><p class="tag">LABORATORIO DE CÓMPUTO</p><h1>Tu próximo turno<br>empieza aquí.</h1><p>Consulta horarios libres y reserva un puesto para trabajar en el laboratorio.</p><a class="primary" href="#turnos">Ver horarios <span aria-hidden="true">→</span></a></div><div class="preview"><p class="tag">PRÓXIMO TURNO LIBRE</p><h2 id="proximo"></h2><p id="detalle-proximo"></p></div></div><div class="under"><strong>Laboratorio A</strong><span>Pabellón tecnológico · Segundo piso</span><span>Turnos de 60 minutos</span></div></section>
+<section id="turnos" class="view" hidden><p class="tag">LABORATORIO A</p><h1>Horarios disponibles</h1><p>Elige un turno de 60 minutos.</p><div id="lista" class="deck"></div></section>
+<section id="formulario" class="view" hidden><a href="#turnos">← Volver a horarios</a><h1>Completa tu reserva</h1><p id="turno"></p><form><label for="nombre">Nombre y apellido</label><input id="nombre" required maxlength="60" placeholder="Ej. Ana Torres" autocomplete="off"><p class="hint">Usa un nombre ficticio para la demostración.</p><button class="primary">Confirmar reserva</button><div id="error" role="alert"></div></form></section>
+<section id="confirmacion" class="view" hidden><div class="receipt"><span class="check" aria-hidden="true">✓</span><p class="tag">LABORATORIO A</p><h1>Reserva confirmada</h1><p id="comprobante"></p><div class="actions"><a class="primary" href="#reservas">Ver mis reservas</a><a href="#turnos">Volver a horarios</a></div></div></section>
+<section id="reservas" class="view" hidden><p class="tag">LABORATORIO A</p><h1>Mis reservas</h1><p>Aquí puedes revisar tus turnos y liberarlos si ya no los necesitas.</p><div id="guardadas" class="deck"></div><p id="aviso" role="status"></p></section>
+</main><footer>ReservaLab · Proyecto académico · Horarios de demostración</footer></body></html>
